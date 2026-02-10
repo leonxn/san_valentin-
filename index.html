@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💖 San Valentín 💖</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ==================== PANTALLA 1: Intro con corazones ==================== -->
+    <div id="screen1" class="screen active">
+        <div id="hearts-container"></div>
+        <div class="intro-content">
+            <h1 class="intro-title">💖 Tengo algo que decirte 💖</h1>
+            <p class="intro-subtitle">Presiona cualquier tecla o toca la pantalla para comenzar...</p>
+        </div>
+    </div>
+
+    <!-- ==================== PANTALLA 2: Gato + nubes ==================== -->
+    <div id="screen2" class="screen">
+        <div id="clouds-container">
+            <div class="cloud cloud1"></div>
+            <div class="cloud cloud2"></div>
+            <div class="cloud cloud3"></div>
+            <div class="cloud cloud4"></div>
+            <div class="cloud cloud5"></div>
+        </div>
+        <div class="cat-section">
+            <img src="gatos.png" alt="Gatitos" class="cat-image" id="catImage">
+            <p class="cat-text" id="catText">Un momento, ya empezaremos... 💕</p>
+        </div>
+    </div>
+
+    <!-- ==================== PANTALLA 3: Pregunta San Valentín ==================== -->
+    <div id="screen3" class="screen">
+        <div id="hearts-container2"></div>
+        <div class="valentine-content">
+            <div id="pensalo-container"></div>
+            <h1 class="valentine-question" id="valentineQuestion">¿Quieres ser mi San Valentín? 💝</h1>
+            <div class="buttons-container" id="buttonsContainer">
+                <button class="btn btn-yes" id="btnYes">SÍ 💖</button>
+                <button class="btn btn-no" id="btnNo">NO 💔</button>
+            </div>
+            <!-- Mensaje de aceptación -->
+            <div id="acceptedMessage" class="accepted-message hidden">
+                <div class="accepted-hearts">💖💕💖💕💖</div>
+                <h2>¡Gracias por aceptar!</h2>
+                <p>No te arrepentirás, te amo mucho 💕</p>
+                <p>Se hará lo posible por complacerte 🌹</p>
+                <div class="accepted-hearts">💖💕💖💕💖</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
